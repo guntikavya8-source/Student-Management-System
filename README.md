@@ -1,11 +1,15 @@
-# 🎓 Student Management System
+# Student Management System
 
-A simple and efficient Student Management System built using **Python** and **SQLite** to add, view, and delete student records.
+A Python Student Management System using SQLite to add, view, search, and delete student records.
 
 ## Features
 - Add Student
 - View Students
 - Delete Student
+- Search Student
+
+## Technologies Used
+- Python
+- SQLite
 
 ## How to Run
-python main.py
